@@ -1,0 +1,11 @@
+if you did any updated in aws server, like added SG
+if u want those changes in statefile
+commands: 
+terrafrom init
+terrafrom plan
+terrafrom apply -auto-approve
+
+then apply terrafrom refresh command
+terrafrom refresh
+
+note: terraform apply -refresh-only   = Updates state without making changes
